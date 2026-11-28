@@ -19,14 +19,20 @@ cloudinary.config({
   api_key: process.env.CLOUDINARY_API_KEY,
   api_secret: process.env.CLOUDINARY_API_SECRET,
 });
-console.log(
-  "Cloudinary Secret Fingerprint:",
-  crypto
-    .createHash("sha256")
-    .update(process.env.CLOUDINARY_API_SECRET || "")
-    .digest("hex")
-    .slice(-40)
-);
+
+(async () => {
+  try {
+    const result = await cloudinary.api.ping();
+
+    console.log("CLOUDINARY PING SUCCESS:", result.status);
+  } catch (error) {
+    console.error("CLOUDINARY PING FAILED:", {
+      message: error.message,
+      http_code: error.http_code,
+    });
+  }
+})();
+
 /* =========================================================
    MIDDLEWARE
 ========================================================= */
