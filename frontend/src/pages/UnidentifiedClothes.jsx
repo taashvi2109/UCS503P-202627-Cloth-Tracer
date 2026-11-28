@@ -4,7 +4,7 @@ import { useNavigate } from "react-router-dom";
 import "../styles/UnidentifiedClothes.css";
 import API_URL from "../api";
 
-const AI_API_URL = "http://127.0.0.1:8000";
+const AI_API_URL = "https://meticulous-intuition-production-3163de5e.up.railway.app";
 
 function UnidentifiedClothes() {
   const navigate = useNavigate();
