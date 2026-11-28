@@ -22,11 +22,10 @@ from fastapi.middleware.cors import CORSMiddleware
 # 1. LOAD ENVIRONMENT VARIABLES
 # ==========================================
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-ENV_PATH = PROJECT_ROOT / "laundry-backend" / ".env"
+CURRENT_DIR = Path(__file__).resolve().parent
 
-load_dotenv(ENCURRENT_DIR = Path(__file__).resolve().parent
-
+# Local development: locate the repository root containing laundry-backend/.env.
+# Railway: environment variables are injected by the service, so .env is optional.
 PROJECT_ROOT = next(
     (
         path for path in [CURRENT_DIR, *CURRENT_DIR.parents]
@@ -37,12 +36,13 @@ PROJECT_ROOT = next(
 
 ENV_PATH = PROJECT_ROOT / "laundry-backend" / ".env"
 
-load_dotenv(ENV_PATH)
+if ENV_PATH.exists():
+    load_dotenv(ENV_PATH, override=False)
+    print("Loaded local environment file:", ENV_PATH)
+else:
+    print("No local .env file found; using injected environment variables.")
 
-print("Environment loaded:", ENV_PATH)
-print("Environment variables loaded successfully!")V_PATH)
-
-print("Environment loaded:", ENV_PATH)
+print("Environment variables initialized.")
 
 
 # ==========================================
@@ -125,7 +125,8 @@ app.add_middleware(
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "http://localhost:5174",
-        "http://127.0.0.1:5174"
+        "http://127.0.0.1:5174",
+        "https://splendid-enchantment-production-816de9ba.up.railway.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],
