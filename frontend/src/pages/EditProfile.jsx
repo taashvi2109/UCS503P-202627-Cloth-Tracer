@@ -33,7 +33,7 @@ function EditProfile() {
         }
 
         const response = await fetch(
-          `http://localhost:5000/api/users/${userId}`
+          `http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/users/${userId}`
         );
 
         const data = await response.json();
@@ -151,7 +151,7 @@ function EditProfile() {
       );
 
       const response = await fetch(
-        `http://localhost:5000/api/users/${userId}`,
+        `http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/users/${userId}`,
         {
           method: "PUT",
 

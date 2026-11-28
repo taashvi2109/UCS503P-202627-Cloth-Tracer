@@ -24,7 +24,7 @@ function ViewComplaints() {
 
       try {
         const response = await fetch(
-          `http://localhost:5000/api/complaints/${studentId}`
+          `http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/complaints/${studentId}`
         );
 
         const result = await response.json();

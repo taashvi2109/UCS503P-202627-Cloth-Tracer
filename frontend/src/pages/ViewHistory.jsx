@@ -28,7 +28,7 @@ function ViewHistory() {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/laundry/${studentId}`
+        `http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/laundry/${studentId}`
       );
 
       const result = await response.json();
@@ -164,7 +164,7 @@ function ViewHistory() {
       }
 
       const response = await fetch(
-        `http://localhost:5000/api/laundry/record/${receipt.recordId}/${studentId}`
+        `http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/laundry/record/${receipt.recordId}/${studentId}`
       );
 
       const result = await response.json();
@@ -184,7 +184,7 @@ function ViewHistory() {
 
       // Get student details
       const userResponse = await fetch(
-        `http://localhost:5000/api/users/${studentId}`
+        `http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/users/${studentId}`
       );
 
       const userResult = await userResponse.json();
@@ -264,7 +264,7 @@ function ViewHistory() {
       setConfirmingId(receipt.recordId);
 
       const response = await fetch(
-        `http://localhost:5000/api/laundry/record/${receipt.recordId}/confirm-received`,
+        `http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/laundry/record/${receipt.recordId}/confirm-received`,
         {
           method: "PATCH",
           headers: {

@@ -350,7 +350,7 @@ function SubmitLaundry() {
       // ==================================================
 
       const response = await fetch(
-        "http://localhost:5000/api/laundry/submit",
+        "http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/laundry/submit",
         {
           method: "POST",
           body: formData,
