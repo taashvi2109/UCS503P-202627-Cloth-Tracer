@@ -20,18 +20,26 @@ cloudinary.config({
   api_secret: process.env.CLOUDINARY_API_SECRET,
 });
 
+
 (async () => {
   try {
     const result = await cloudinary.api.ping();
-
     console.log("CLOUDINARY PING SUCCESS:", result.status);
   } catch (error) {
-    console.error("CLOUDINARY PING FAILED:", {
-      message: error.message,
-      http_code: error.http_code,
-    });
+    console.error("CLOUDINARY PING ERROR DETAILS:");
+    console.error("Error type:", typeof error);
+    console.error("Error name:", error?.name);
+    console.error("Error message:", error?.message);
+    console.error("Error string:", String(error));
+    console.error("Error stack:", error?.stack);
+    console.error(
+      "Nested error:",
+      error?.error?.message || error?.error
+    );
+    console.error("Error keys:", Object.keys(error || {}));
   }
 })();
+
 
 /* =========================================================
    MIDDLEWARE
