@@ -28,7 +28,9 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "http://localhost:5174"
+      "http://localhost:5174",
+      "https://splendid-enchantment-production-816de9ba.up.railway.app",
+      "https://splendid-enchantment-production.up.railway.app"
     ],
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     credentials: true,
