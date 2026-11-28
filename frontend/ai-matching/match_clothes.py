@@ -25,7 +25,22 @@ from fastapi.middleware.cors import CORSMiddleware
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 ENV_PATH = PROJECT_ROOT / "laundry-backend" / ".env"
 
+load_dotenv(ENCURRENT_DIR = Path(__file__).resolve().parent
+
+PROJECT_ROOT = next(
+    (
+        path for path in [CURRENT_DIR, *CURRENT_DIR.parents]
+        if (path / "laundry-backend" / ".env").exists()
+    ),
+    CURRENT_DIR
+)
+
+ENV_PATH = PROJECT_ROOT / "laundry-backend" / ".env"
+
 load_dotenv(ENV_PATH)
+
+print("Environment loaded:", ENV_PATH)
+print("Environment variables loaded successfully!")V_PATH)
 
 print("Environment loaded:", ENV_PATH)
 
