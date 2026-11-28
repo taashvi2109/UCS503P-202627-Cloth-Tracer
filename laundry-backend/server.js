@@ -19,14 +19,13 @@ cloudinary.config({
   api_key: process.env.CLOUDINARY_API_KEY,
   api_secret: process.env.CLOUDINARY_API_SECRET,
 });
-console.log("Cloudinary API Key:", process.env.CLOUDINARY_API_KEY);
-
 console.log(
   "Cloudinary Secret Fingerprint:",
   crypto
     .createHash("sha256")
     .update(process.env.CLOUDINARY_API_SECRET || "")
     .digest("hex")
+    .slice(-40)
 );
 /* =========================================================
    MIDDLEWARE
