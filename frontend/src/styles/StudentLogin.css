@@ -1,0 +1,447 @@
+* {
+  box-sizing: border-box;
+}
+
+.auth-page {
+  min-height: 100vh;
+  width: 100%;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+
+  overflow: hidden;
+
+  background-image:
+    url("https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=2000&q=85");
+
+  background-size: cover;
+  background-position: center;
+}
+
+
+/* Background overlay */
+
+.auth-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(240, 246, 253, 0.94),
+      rgba(232, 240, 250, 0.82)
+    );
+}
+
+
+/* =========================
+   BRAND
+========================= */
+
+.auth-brand {
+  position: absolute;
+
+  top: 28px;
+  left: 40px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  z-index: 2;
+}
+
+.auth-brand h2 {
+  margin: 0;
+
+  font-size: 23px;
+
+  letter-spacing: -0.5px;
+
+  color: #17396f;
+}
+
+.auth-brand h2 span {
+  color: #1764c0;
+}
+
+.auth-brand p {
+  margin: 3px 0 0;
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+
+  font-weight: 600;
+
+  color: #31527e;
+}
+
+
+/* Logo */
+
+.brand-symbol {
+  width: 48px;
+  height: 48px;
+
+  position: relative;
+}
+
+.hanger-hook {
+  position: absolute;
+
+  top: 2px;
+  left: 21px;
+
+  width: 9px;
+  height: 13px;
+
+  border: 3px solid #173d78;
+
+  border-bottom: none;
+
+  border-radius: 8px 8px 0 0;
+}
+
+.shirt-symbol {
+  position: absolute;
+
+  top: 13px;
+  left: 8px;
+
+  width: 31px;
+  height: 23px;
+
+  border: 3px solid #173d78;
+
+  border-radius: 4px 4px 10px 10px;
+}
+
+.shirt-neck {
+  width: 10px;
+  height: 6px;
+
+  margin: -3px auto 0;
+
+  border: 3px solid #173d78;
+
+  border-top: none;
+
+  border-radius: 0 0 8px 8px;
+}
+
+.brand-wave {
+  position: absolute;
+
+  bottom: 4px;
+  left: 5px;
+
+  width: 38px;
+  height: 7px;
+
+  border-bottom: 3px solid #2472c7;
+
+  border-radius: 50%;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.auth-card {
+  position: relative;
+
+  z-index: 2;
+
+  width: 470px;
+  max-width: 100%;
+
+  padding: 45px 45px 38px;
+
+  background: rgba(255, 255, 255, 0.97);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  border-radius: 25px;
+
+  text-align: center;
+
+  box-shadow:
+    0 25px 70px rgba(21, 51, 91, 0.18);
+}
+
+
+/* Icon */
+
+.auth-icon {
+  width: 64px;
+  height: 64px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 18px;
+
+  background: #edf4ff;
+
+  font-size: 31px;
+}
+
+
+/* Heading */
+
+.auth-card h1 {
+  margin: 0;
+
+  color: #142f61;
+
+  font-size: 31px;
+
+  font-weight: 700;
+}
+
+.auth-subtitle {
+  margin: 11px 0 32px;
+
+  color: #69778d;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+}
+
+
+/* =========================
+   THAPAR BUTTON
+========================= */
+
+.thapar-auth-button {
+  width: 100%;
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #163c78;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(22, 60, 120, 0.18);
+
+  transition:
+    transform 0.2s,
+    background 0.2s;
+}
+
+.thapar-auth-button:hover {
+  background: #20549b;
+
+  transform: translateY(-1px);
+}
+
+.thapar-logo {
+  width: 28px;
+  height: 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 6px;
+
+  background: white;
+
+  color: #173d78;
+
+  font-weight: 800;
+
+  font-size: 15px;
+}
+
+.auth-arrow {
+  margin-left: auto;
+
+  margin-right: 16px;
+
+  font-size: 21px;
+}
+
+
+/* =========================
+   VERIFIED
+========================= */
+
+.verified-message {
+  margin-top: 20px;
+
+  padding: 12px 14px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border-radius: 9px;
+
+  background: #f1f7f4;
+}
+
+.verified-message span {
+  color: #2c8a68;
+
+  font-weight: 700;
+}
+
+.verified-message p {
+  margin: 0;
+
+  color: #65766f;
+
+  font-size: 12px;
+}
+
+.verified-message strong {
+  color: #24518a;
+}
+
+
+/* Note */
+
+.auth-note {
+  margin: 20px 10px 25px;
+
+  color: #7b8799;
+
+  font-size: 12px;
+
+  line-height: 1.6;
+}
+
+
+/* Back */
+
+.back-home {
+  border: none;
+
+  background: transparent;
+
+  color: #68758a;
+
+  font-size: 13px;
+
+  cursor: pointer;
+}
+
+.back-home:hover {
+  color: #17488f;
+}
+
+
+/* Footer */
+
+.auth-footer {
+  position: absolute;
+
+  bottom: 16px;
+
+  z-index: 2;
+
+  margin: 0;
+
+  color: #66758a;
+
+  font-size: 11px;
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .auth-page {
+    padding: 95px 16px 55px;
+
+    background-position: center;
+  }
+
+  .auth-brand {
+    top: 20px;
+    left: 20px;
+  }
+
+  .auth-brand h2 {
+    font-size: 19px;
+  }
+
+  .auth-brand p {
+    font-size: 7px;
+
+    letter-spacing: 1.5px;
+  }
+
+  .brand-symbol {
+    transform: scale(0.85);
+  }
+
+  .auth-card {
+    padding: 32px 22px 28px;
+
+    border-radius: 20px;
+  }
+
+  .auth-icon {
+    width: 55px;
+    height: 55px;
+
+    font-size: 27px;
+
+    margin-bottom: 16px;
+  }
+
+  .auth-card h1 {
+    font-size: 26px;
+  }
+
+  .auth-subtitle {
+    font-size: 12px;
+
+    margin-bottom: 25px;
+  }
+
+  .thapar-auth-button {
+    height: 55px;
+
+    font-size: 13px;
+  }
+
+  .auth-note {
+    font-size: 11px;
+  }
+}

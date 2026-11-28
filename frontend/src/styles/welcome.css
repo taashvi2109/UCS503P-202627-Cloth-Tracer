@@ -1,0 +1,916 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Arial,
+    sans-serif;
+}
+
+
+/* =========================================
+   MAIN PAGE + LAUNDRY BACKGROUND
+========================================= */
+
+.landing-page {
+  min-height: 100vh;
+  width: 100%;
+
+  position: relative;
+
+  overflow-x: hidden;
+
+  color: #142b55;
+
+  background:
+    linear-gradient(
+      rgba(245, 248, 252, 0.78),
+      rgba(245, 248, 252, 0.84)
+    ),
+    url("https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=2200&q=90");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+  background-attachment: fixed;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+  width: 100%;
+
+  padding: 22px 5%;
+
+  position: relative;
+
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+}
+
+
+/* =========================================
+   SMALL LOGO
+========================================= */
+
+.brand-logo {
+  width: 58px;
+  height: 58px;
+
+  position: relative;
+}
+
+.hanger-hook {
+  position: absolute;
+
+  top: 0;
+  left: 24px;
+
+  width: 18px;
+  height: 20px;
+
+  border-left: 3px solid #173d78;
+  border-top: 3px solid #173d78;
+
+  border-radius: 50%;
+
+  transform: rotate(35deg);
+}
+
+.shirt-logo {
+  position: absolute;
+
+  left: 10px;
+  top: 19px;
+
+  width: 39px;
+  height: 27px;
+
+  border: 3px solid #173d78;
+
+  border-radius: 3px 3px 7px 7px;
+}
+
+.shirt-neck {
+  width: 15px;
+  height: 7px;
+
+  position: absolute;
+
+  top: -4px;
+  left: 9px;
+
+  background: #f4f7fc;
+
+  border-bottom: 3px solid #173d78;
+
+  border-radius: 50%;
+}
+
+.brand-wave {
+  position: absolute;
+
+  left: 3px;
+  bottom: 5px;
+
+  width: 49px;
+  height: 13px;
+
+  border-bottom: 5px solid #287bd7;
+
+  border-radius: 50%;
+}
+
+.brand-bubble {
+  position: absolute;
+
+  border: 2px solid #5a9de3;
+
+  border-radius: 50%;
+}
+
+.bubble1 {
+  width: 8px;
+  height: 8px;
+
+  right: 0;
+  top: 24px;
+}
+
+.bubble2 {
+  width: 14px;
+  height: 14px;
+
+  right: -8px;
+  top: 36px;
+}
+
+
+/* =========================================
+   BRAND TEXT
+========================================= */
+
+.brand-text h2 {
+  margin: 0;
+
+  font-size: 24px;
+
+  font-weight: 800;
+
+  letter-spacing: -1px;
+
+  color: #132b58;
+}
+
+.brand-text h2 span {
+  color: #1764d1;
+}
+
+.brand-text p {
+  margin: 3px 0 0;
+
+  font-size: 9px;
+
+  letter-spacing: 1.6px;
+
+  font-weight: 600;
+
+  color: #536988;
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+.main-section {
+  width: 100%;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  text-align: center;
+
+  padding: 4px 20px 55px;
+}
+
+
+/* =========================================
+   MAIN LOGO
+========================================= */
+
+.main-logo {
+  width: 120px;
+  height: 91px;
+
+  position: relative;
+
+  margin-bottom: 3px;
+}
+
+.big-hook {
+  position: absolute;
+
+  top: -7px;
+  left: 50px;
+
+  width: 20px;
+  height: 28px;
+
+  border-left: 4px solid #173d78;
+  border-top: 4px solid #173d78;
+
+  border-radius: 50%;
+
+  transform: rotate(30deg);
+}
+
+.big-shirt {
+  position: absolute;
+
+  top: 27px;
+  left: 14px;
+
+  width: 91px;
+  height: 54px;
+
+  border: 4px solid #173d78;
+
+  border-radius: 50% 50% 12px 12px;
+
+  clip-path: polygon(
+    0 0,
+    50% 40%,
+    100% 0,
+    100% 100%,
+    0 100%
+  );
+}
+
+.big-shirt-neck {
+  width: 24px;
+  height: 10px;
+
+  position: absolute;
+
+  top: 4px;
+  left: 30px;
+
+  border-bottom: 3px solid #173d78;
+
+  border-radius: 50%;
+}
+
+.big-wave {
+  position: absolute;
+
+  bottom: 1px;
+  left: 2px;
+
+  width: 110px;
+  height: 20px;
+
+  border-bottom: 7px solid #2a83dc;
+
+  border-radius: 50%;
+}
+
+.main-bubble {
+  position: absolute;
+
+  border: 2px solid #579de4;
+
+  border-radius: 50%;
+}
+
+.bubble-a {
+  width: 12px;
+  height: 12px;
+
+  right: -3px;
+  top: 40px;
+}
+
+.bubble-b {
+  width: 20px;
+  height: 20px;
+
+  right: -19px;
+  top: 55px;
+}
+
+.bubble-c {
+  width: 7px;
+  height: 7px;
+
+  right: -24px;
+  top: 78px;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.main-section h1 {
+  margin: 0;
+
+  font-size: clamp(52px, 6vw, 78px);
+
+  line-height: 1;
+
+  letter-spacing: -3.5px;
+
+  font-weight: 800;
+
+  color: #102b5c;
+}
+
+.main-section h1 span {
+  color: #1765d4;
+}
+
+
+/* =========================================
+   TAGLINE
+========================================= */
+
+.tagline {
+  margin-top: 13px;
+
+  font-size: 15px;
+
+  font-weight: 700;
+
+  letter-spacing: 4px;
+
+  color: #183663;
+}
+
+.tagline-line {
+  width: 42px;
+  height: 2px;
+
+  margin: 10px auto;
+
+  background: #4c8cda;
+
+  border-radius: 5px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.description {
+  margin: 0;
+
+  font-family: Georgia, serif;
+
+  font-size: 18px;
+
+  font-style: italic;
+
+  color: #23416f;
+}
+
+
+/* =========================================
+   MANGLA LAUNDRY
+========================================= */
+
+.laundry-name {
+  margin-top: 28px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 13px;
+
+  color: #183664;
+
+  font-size: 20px;
+}
+
+.laundry-name strong {
+  font-weight: 700;
+}
+
+.laundry-name span {
+  font-size: 19px;
+
+  color: #315e9d;
+}
+
+
+/* =========================================
+   SYSTEM TITLE
+========================================= */
+
+.system-title {
+  margin: 5px 0 0;
+
+  font-size: 16px;
+
+  font-weight: 500;
+
+  color: #243d68;
+}
+
+
+/* =========================================
+   LOGIN CARD
+========================================= */
+
+.login-card {
+  width: 580px;
+
+  max-width: 100%;
+
+  margin-top: 28px;
+
+  padding: 35px 45px 32px;
+
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.95);
+
+  border: 1px solid rgba(255, 255, 255, 0.95);
+
+  box-shadow:
+    0 20px 55px rgba(28, 56, 105, 0.18);
+
+  backdrop-filter: blur(15px);
+}
+
+.login-card h2 {
+  margin: 0;
+
+  font-size: 24px;
+
+  color: #152c55;
+}
+
+.card-line {
+  width: 55px;
+  height: 3px;
+
+  margin: 11px auto 26px;
+
+  background: #1c5fc7;
+
+  border-radius: 5px;
+}
+
+.login-as {
+  margin: 0 0 14px;
+
+  font-size: 16px;
+
+  color: #253d62;
+}
+
+
+/* =========================================
+   USER / ADMIN
+========================================= */
+
+.role-buttons {
+  display: flex;
+
+  gap: 15px;
+
+  margin-bottom: 28px;
+}
+
+.role-button {
+  flex: 1;
+
+  height: 58px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  border-radius: 9px;
+
+  border: 2px solid #9ba9bf;
+
+  background: white;
+
+  color: #243a60;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.role-button.active {
+  background: #112f63;
+
+  color: white;
+
+  border-color: #112f63;
+
+  box-shadow:
+    0 5px 15px rgba(17, 47, 99, 0.2);
+}
+
+.user-icon,
+.admin-icon {
+  font-size: 21px;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.input-box {
+  width: 100%;
+
+  height: 60px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  padding: 0 17px;
+
+  margin-bottom: 14px;
+
+  border: 1px solid #d4dae4;
+
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.input-icon {
+  width: 25px;
+
+  color: #59677d;
+
+  font-size: 20px;
+}
+
+.input-box input {
+  flex: 1;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: #263c5f;
+
+  font-size: 15px;
+}
+
+.input-box input::placeholder {
+  color: #9aa1ad;
+}
+
+.password-eye {
+  color: #687388;
+
+  font-size: 17px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   LOGIN BUTTON
+========================================= */
+
+.login-button {
+  width: 100%;
+
+  height: 60px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #122f63;
+
+  color: white;
+
+  font-size: 17px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.login-button:hover {
+  background: #17417e;
+
+  transform: translateY(-1px);
+}
+
+.login-arrow {
+  margin-right: 10px;
+
+  font-size: 22px;
+}
+
+
+/* =========================================
+   OR
+========================================= */
+
+.or-section {
+  display: flex;
+
+  align-items: center;
+
+  gap: 16px;
+
+  margin: 25px 0;
+}
+
+.or-section div {
+  flex: 1;
+
+  height: 1px;
+
+  background: #d9dde5;
+}
+
+.or-section span {
+  font-size: 14px;
+
+  color: #687489;
+}
+
+
+/* =========================================
+   FORGOT PASSWORD
+========================================= */
+
+.forgot-password {
+  border: none;
+
+  background: none;
+
+  color: #284b82;
+
+  font-size: 14px;
+
+  cursor: pointer;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .landing-page {
+    background-attachment: scroll;
+
+    background-position: center;
+  }
+
+  .header {
+    padding: 15px 18px;
+  }
+
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand-text h2 {
+    font-size: 17px;
+  }
+
+  .brand-text p {
+    font-size: 6px;
+
+    letter-spacing: 1px;
+  }
+
+  .main-section {
+    padding: 8px 15px 35px;
+  }
+
+  .main-logo {
+    transform: scale(0.72);
+
+    margin-bottom: -7px;
+  }
+
+  .main-section h1 {
+    font-size: 45px;
+
+    letter-spacing: -2.5px;
+  }
+
+  .tagline {
+    font-size: 10px;
+
+    letter-spacing: 2.5px;
+  }
+
+  .description {
+    font-size: 13px;
+  }
+
+  .laundry-name {
+    margin-top: 18px;
+
+    font-size: 15px;
+
+    gap: 8px;
+  }
+
+  .laundry-name span {
+    font-size: 15px;
+  }
+
+  .system-title {
+    font-size: 12px;
+  }
+
+  .login-card {
+    width: 100%;
+
+    margin-top: 20px;
+
+    padding: 27px 18px 25px;
+
+    border-radius: 20px;
+  }
+
+  .login-card h2 {
+    font-size: 21px;
+  }
+
+  .login-as {
+    font-size: 14px;
+  }
+
+  .role-buttons {
+    gap: 9px;
+
+    margin-bottom: 20px;
+  }
+
+  .role-button {
+    height: 52px;
+
+    gap: 7px;
+
+    font-size: 12px;
+  }
+
+  .user-icon,
+  .admin-icon {
+    font-size: 18px;
+  }
+
+  .input-box {
+    height: 53px;
+
+    padding: 0 12px;
+  }
+
+  .input-box input {
+    font-size: 12px;
+  }
+
+  .input-icon {
+    font-size: 17px;
+  }
+
+  .login-button {
+    height: 54px;
+
+    font-size: 15px;
+  }
+
+  .or-section {
+    margin: 20px 0;
+  }
+
+  .forgot-password {
+    font-size: 12px;
+  }
+}
+
+
+/* SMALL PHONES */
+
+@media (max-width: 380px) {
+
+  .main-section h1 {
+    font-size: 39px;
+  }
+
+  .tagline {
+    font-size: 8px;
+
+    letter-spacing: 2px;
+  }
+
+  .description {
+    font-size: 12px;
+  }
+
+  .laundry-name {
+    font-size: 14px;
+  }
+
+  .role-button {
+    font-size: 10px;
+  }
+
+  .login-card {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+}
+
+.login-info {
+  margin: -5px 0 20px;
+  text-align: center;
+}
+
+.login-info p {
+  margin: 0;
+  color: #7a8597;
+  font-size: 13px;
+}
+
+.staff-direct-button {
+  width: 100%;
+  height: 52px;
+
+  border: 1.5px solid #9eabc0;
+  border-radius: 8px;
+
+  background: white;
+  color: #17345f;
+
+  font-size: 15px;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.staff-direct-button:hover {
+  border-color: #173f82;
+  background: #f6f9ff;
+}

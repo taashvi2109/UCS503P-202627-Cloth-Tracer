@@ -1,0 +1,95 @@
+.students-page {
+  min-height: 100vh;
+  padding: 35px;
+  background: #f5f7fb;
+}
+
+.students-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.students-header h1 {
+  margin: 0;
+  color: #173d68;
+  font-size: 30px;
+}
+
+.students-header p {
+  margin-top: 6px;
+  color: #666;
+}
+
+.back-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #173d68;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.students-card {
+  background: white;
+  border-radius: 14px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.students-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.students-card-header h2 {
+  margin: 0;
+  color: #333;
+}
+
+.students-card-header span {
+  color: #666;
+}
+
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.students-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.students-table th,
+.students-table td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #e5e5e5;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.students-table th {
+  background: #173d68;
+  color: white;
+}
+
+.students-table tr:hover {
+  background: #f7f9fc;
+}
+
+.students-message {
+  text-align: center;
+  padding: 40px;
+  color: #777;
+}
+
+.students-error {
+  text-align: center;
+  padding: 30px;
+  color: #c62828;
+}

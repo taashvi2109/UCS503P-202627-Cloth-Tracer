@@ -1,0 +1,487 @@
+* {
+  box-sizing: border-box;
+}
+
+.history-page {
+  min-height: 100vh;
+
+  background:
+    linear-gradient(
+      rgba(248, 246, 252, 0.78),
+      rgba(255, 255, 255, 0.90)
+    ),
+    url("../assets/image.png");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  color: #17105c;
+
+  padding-bottom: 30px;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.history-header {
+  width: 100%;
+  max-width: 900px;
+
+  margin: 0 auto;
+
+  padding: 22px 25px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 15px;
+}
+
+.history-back-button {
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid #ddd6ef;
+
+  border-radius: 8px;
+
+  background: white;
+
+  color: #3515a5;
+
+  font-size: 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  box-shadow: 0 2px 8px rgba(50, 20, 120, 0.08);
+}
+
+.history-back-button:hover {
+  background: #f7f3ff;
+}
+
+.history-title {
+  flex: 1;
+}
+
+.history-title h1 {
+  margin: 0;
+
+  font-size: 24px;
+
+  font-weight: 800;
+
+  color: #21106e;
+}
+
+.history-title p {
+  margin: 3px 0 0;
+
+  font-size: 12px;
+
+  color: #77718d;
+}
+
+
+/* =========================================
+   HEADER ACTIONS
+========================================= */
+
+.history-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+.history-notification,
+.history-profile {
+  width: 39px;
+  height: 39px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  cursor: pointer;
+
+  position: relative;
+}
+
+.history-notification {
+  background: white;
+
+  color: #32118e;
+
+  font-size: 20px;
+
+  box-shadow: 0 2px 8px rgba(50, 20, 120, 0.10);
+}
+
+.history-notification span {
+  position: absolute;
+
+  top: -2px;
+  right: -2px;
+
+  width: 16px;
+  height: 16px;
+
+  border-radius: 50%;
+
+  background: #e54848;
+
+  color: white;
+
+  font-size: 9px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: bold;
+}
+
+.history-profile {
+  background: #4b19c7;
+
+  color: white;
+
+  font-size: 17px;
+}
+
+
+/* =========================================
+   MAIN CONTENT
+========================================= */
+
+.history-content {
+  width: 90%;
+
+  max-width: 700px;
+
+  margin: 0 auto;
+}
+
+.previous-title {
+  margin: 5px 0 10px;
+
+  font-size: 14px;
+
+  font-weight: 700;
+
+  color: #21106e;
+}
+
+
+/* =========================================
+   RECEIPT LIST
+========================================= */
+
+.receipt-list {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+
+/* =========================================
+   RECEIPT CARD
+========================================= */
+
+.history-receipt-card {
+  width: 100%;
+
+  min-height: 72px;
+
+  padding: 10px 12px;
+
+  background: rgba(255, 255, 255, 0.96);
+
+  border: 1px solid #e2dced;
+
+  border-radius: 11px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  box-shadow:
+    0 3px 12px rgba(40, 20, 100, 0.09);
+
+  transition: 0.2s;
+}
+
+.history-receipt-card:hover {
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 5px 15px rgba(40, 20, 100, 0.12);
+}
+
+
+/* =========================================
+   RECEIPT ICON
+========================================= */
+
+.history-receipt-icon {
+  width: 48px;
+  height: 48px;
+
+  flex-shrink: 0;
+
+  border-radius: 8px;
+
+  background: #f0eaff;
+
+  color: #5120b8;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 24px;
+}
+
+
+/* =========================================
+   RECEIPT DETAILS
+========================================= */
+
+.history-receipt-details {
+  flex: 1;
+
+  min-width: 0;
+}
+
+.history-receipt-details h3 {
+  margin: 0 0 5px;
+
+  font-size: 12px;
+
+  font-weight: 700;
+
+  color: #25116f;
+}
+
+.history-receipt-details p {
+  margin: 3px 0;
+
+  font-size: 9px;
+
+  color: #77718c;
+}
+
+.history-receipt-details p span {
+  color: #4a1db0;
+
+  margin-right: 6px;
+}
+
+
+/* =========================================
+   VIEW RECEIPT BUTTON
+========================================= */
+
+.view-receipt-button {
+  min-width: 105px;
+
+  height: 32px;
+
+  padding: 0 10px;
+
+  background: white;
+
+  border: 1px solid #5930b8;
+
+  border-radius: 6px;
+
+  color: #4320a5;
+
+  font-size: 9px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+
+  transition: 0.2s;
+}
+
+.view-receipt-button:hover {
+  background: #f5f0ff;
+}
+
+
+/* =========================================
+   INFO BOX
+========================================= */
+
+.history-info {
+  margin-top: 10px;
+
+  padding: 9px 12px;
+
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 9px;
+
+  border-radius: 8px;
+
+  background: #f5f0ff;
+
+  border: 1px solid #e4dafa;
+}
+
+.history-info-icon {
+  width: 22px;
+  height: 22px;
+
+  flex-shrink: 0;
+
+  border: 1px solid #5b2ab6;
+
+  border-radius: 50%;
+
+  color: #4a1cad;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 12px;
+}
+
+.history-info p {
+  margin: 1px 0;
+
+  font-size: 9px;
+
+  line-height: 1.4;
+
+  color: #5f5877;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+  .history-page {
+    padding-bottom: 20px;
+  }
+
+  .history-header {
+    padding: 16px;
+
+    gap: 10px;
+  }
+
+  .history-title h1 {
+    font-size: 20px;
+  }
+
+  .history-title p {
+    font-size: 10px;
+  }
+
+  .history-back-button {
+    width: 38px;
+    height: 38px;
+
+    font-size: 22px;
+  }
+
+  .history-notification,
+  .history-profile {
+    width: 35px;
+    height: 35px;
+  }
+
+  .history-content {
+    width: 94%;
+  }
+
+  .history-receipt-card {
+    padding: 9px;
+
+    gap: 9px;
+  }
+
+  .history-receipt-icon {
+    width: 42px;
+    height: 42px;
+
+    font-size: 21px;
+  }
+
+  .history-receipt-details h3 {
+    font-size: 11px;
+  }
+
+  .history-receipt-details p {
+    font-size: 8px;
+  }
+
+  .view-receipt-button {
+    min-width: 88px;
+
+    height: 30px;
+
+    font-size: 8px;
+
+    padding: 0 6px;
+  }
+}
+
+
+@media (max-width: 450px) {
+
+  .history-actions {
+    gap: 5px;
+  }
+
+  .history-profile {
+    display: none;
+  }
+
+  .history-receipt-card {
+    gap: 7px;
+  }
+
+  .history-receipt-icon {
+    width: 38px;
+    height: 38px;
+
+    font-size: 19px;
+  }
+
+  .view-receipt-button {
+    min-width: 82px;
+
+    font-size: 7.5px;
+  }
+}

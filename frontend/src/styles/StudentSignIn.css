@@ -1,0 +1,601 @@
+* {
+  box-sizing: border-box;
+}
+
+
+/* =====================================================
+   MAIN PAGE
+===================================================== */
+
+.signin-page {
+
+  min-height: 100vh;
+  width: 100%;
+
+  position: relative;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+
+  background-image:
+
+    linear-gradient(
+      135deg,
+      rgba(235, 243, 251, 0.90),
+      rgba(240, 246, 252, 0.78)
+    ),
+
+    url("../assets/laundry-bg.jpg");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-repeat: no-repeat;
+
+}
+
+
+/* =====================================================
+   OVERLAY
+===================================================== */
+
+.signin-overlay {
+
+  position: absolute;
+
+  inset: 0;
+
+  background: rgba(
+    255,
+    255,
+    255,
+    0.08
+  );
+
+  pointer-events: none;
+
+}
+
+
+/* =====================================================
+   BRAND
+===================================================== */
+
+.signin-brand {
+
+  position: absolute;
+
+  top: 28px;
+
+  left: 40px;
+
+  z-index: 5;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+}
+
+
+.signin-brand-logo {
+
+  width: 48px;
+
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.85
+    );
+
+  font-size: 23px;
+
+}
+
+
+.signin-brand h2 {
+
+  margin: 0;
+
+  color: #17396f;
+
+  font-size: 23px;
+
+  font-weight: 700;
+
+}
+
+
+.signin-brand h2 span {
+
+  color: #1764c0;
+
+}
+
+
+.signin-brand p {
+
+  margin: 3px 0 0;
+
+  color: #31527e;
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+
+  font-weight: 600;
+
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.signin-card {
+
+  position: relative;
+
+  z-index: 3;
+
+  width: 500px;
+
+  max-width: 95%;
+
+  padding: 48px 45px;
+
+  background:
+    rgba(
+      255,
+      255,
+      255,
+      0.97
+    );
+
+  border-radius: 26px;
+
+  text-align: center;
+
+  box-shadow:
+    0 25px 70px
+    rgba(
+      21,
+      51,
+      91,
+      0.18
+    );
+
+}
+
+
+/* =====================================================
+   ICON
+===================================================== */
+
+.signin-icon {
+
+  width: 68px;
+
+  height: 68px;
+
+  margin: 0 auto 20px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 18px;
+
+  background: #edf4ff;
+
+  font-size: 31px;
+
+}
+
+
+/* =====================================================
+   TITLE
+===================================================== */
+
+.signin-card h1 {
+
+  margin: 0;
+
+  color: #142f61;
+
+  font-size: 31px;
+
+  font-weight: 700;
+
+}
+
+
+.signin-subtitle {
+
+  margin: 11px 0 30px;
+
+  color: #69778d;
+
+  font-size: 14px;
+
+  line-height: 1.5;
+
+}
+
+
+/* =====================================================
+   THAPAR BUTTON
+===================================================== */
+
+.thapar-signin-button {
+
+  width: 100%;
+
+  height: 60px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 12px;
+
+  padding: 0 16px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #163c78;
+
+  color: white;
+
+  font-family: inherit;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.2s ease;
+
+  box-shadow:
+    0 8px 20px
+    rgba(
+      22,
+      60,
+      120,
+      0.18
+    );
+
+}
+
+
+.thapar-signin-button:hover {
+
+  background: #20549b;
+
+  transform:
+    translateY(-1px);
+
+}
+
+
+.thapar-signin-button:active {
+
+  transform:
+    translateY(0);
+
+}
+
+
+.thapar-signin-button:disabled {
+
+  opacity: 0.65;
+
+  cursor: not-allowed;
+
+  transform: none;
+
+}
+
+
+/* =====================================================
+   THAPAR LOGO
+===================================================== */
+
+.thapar-logo {
+
+  width: 30px;
+
+  height: 30px;
+
+  min-width: 30px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 6px;
+
+  background: white;
+
+  color: #173d78;
+
+  font-size: 16px;
+
+  font-weight: 800;
+
+}
+
+
+/* =====================================================
+   ARROW
+===================================================== */
+
+.signin-arrow {
+
+  margin-left: auto;
+
+  margin-right: 5px;
+
+  font-size: 21px;
+
+}
+
+
+/* =====================================================
+   INFORMATION
+===================================================== */
+
+.signin-info {
+
+  margin-top: 20px;
+
+  padding: 12px 14px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 8px;
+
+  border-radius: 9px;
+
+  background: #f1f7f4;
+
+}
+
+
+.signin-info > span {
+
+  color: #2c8a68;
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+}
+
+
+.signin-info p {
+
+  margin: 0;
+
+  color: #68776f;
+
+  font-size: 12px;
+
+}
+
+
+.signin-info strong {
+
+  color: #24518a;
+
+}
+
+
+/* =====================================================
+   NOTE
+===================================================== */
+
+.signin-note {
+
+  margin: 20px 5px 25px;
+
+  color: #7b8799;
+
+  font-size: 12px;
+
+  line-height: 1.6;
+
+}
+
+
+/* =====================================================
+   BACK HOME
+===================================================== */
+
+.back-home {
+
+  border: none;
+
+  background: transparent;
+
+  color: #68758a;
+
+  font-family: inherit;
+
+  font-size: 13px;
+
+  cursor: pointer;
+
+  padding: 5px 10px;
+
+}
+
+
+.back-home:hover {
+
+  color: #173f82;
+
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.signin-footer {
+
+  position: absolute;
+
+  bottom: 15px;
+
+  left: 0;
+
+  right: 0;
+
+  z-index: 5;
+
+  margin: 0;
+
+  text-align: center;
+
+  color: #66758a;
+
+  font-size: 11px;
+
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+  .signin-page {
+
+    padding:
+      95px
+      15px
+      55px;
+
+  }
+
+
+  .signin-brand {
+
+    top: 20px;
+
+    left: 20px;
+
+  }
+
+
+  .signin-brand-logo {
+
+    width: 42px;
+
+    height: 42px;
+
+  }
+
+
+  .signin-brand h2 {
+
+    font-size: 19px;
+
+  }
+
+
+  .signin-brand p {
+
+    font-size: 7px;
+
+  }
+
+
+  .signin-card {
+
+    width: 100%;
+
+    padding:
+      32px
+      22px;
+
+    border-radius: 21px;
+
+  }
+
+
+  .signin-icon {
+
+    width: 55px;
+
+    height: 55px;
+
+    font-size: 26px;
+
+  }
+
+
+  .signin-card h1 {
+
+    font-size: 26px;
+
+  }
+
+
+  .signin-subtitle {
+
+    font-size: 12px;
+
+  }
+
+
+  .thapar-signin-button {
+
+    height: 55px;
+
+    font-size: 13px;
+
+  }
+
+
+  .signin-info p {
+
+    font-size: 11px;
+
+  }
+
+}

@@ -1,0 +1,392 @@
+* {
+  box-sizing: border-box;
+}
+
+.staff-auth-page {
+  min-height: 100vh;
+  width: 100%;
+
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+
+  background-image:
+    url("https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&w=2000&q=85");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.staff-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(239, 245, 252, 0.95),
+      rgba(232, 240, 250, 0.84)
+    );
+}
+
+
+/* BRAND */
+
+.staff-brand {
+  position: absolute;
+
+  top: 28px;
+  left: 40px;
+
+  z-index: 2;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.staff-brand-symbol {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 14px;
+
+  background: #edf4ff;
+
+  font-size: 24px;
+}
+
+.staff-brand h2 {
+  margin: 0;
+
+  color: #17396f;
+
+  font-size: 23px;
+}
+
+.staff-brand h2 span {
+  color: #1764c0;
+}
+
+.staff-brand p {
+  margin: 3px 0 0;
+
+  color: #31527e;
+
+  font-size: 9px;
+
+  letter-spacing: 2px;
+
+  font-weight: 600;
+}
+
+
+/* CARD */
+
+.staff-card {
+  position: relative;
+
+  z-index: 2;
+
+  width: 470px;
+  max-width: 100%;
+
+  padding: 43px 45px 36px;
+
+  border-radius: 25px;
+
+  background: rgba(255, 255, 255, 0.97);
+
+  text-align: center;
+
+  box-shadow:
+    0 25px 70px rgba(21, 51, 91, 0.18);
+}
+
+
+/* ICON */
+
+.staff-icon {
+  width: 64px;
+  height: 64px;
+
+  margin: 0 auto 19px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 18px;
+
+  background: #edf4ff;
+
+  font-size: 29px;
+}
+
+
+/* TITLE */
+
+.staff-card h1 {
+  margin: 0;
+
+  color: #142f61;
+
+  font-size: 31px;
+}
+
+.staff-subtitle {
+  margin: 10px 0 30px;
+
+  color: #69778d;
+
+  font-size: 14px;
+}
+
+
+/* FORM */
+
+.staff-card form {
+  text-align: left;
+}
+
+.staff-card label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #172f59;
+
+  font-size: 14px;
+
+  font-weight: 600;
+}
+
+
+/* INPUT */
+
+.staff-input {
+  height: 57px;
+
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 0 16px;
+
+  margin-bottom: 19px;
+
+  border: 1px solid #d2d9e4;
+
+  border-radius: 10px;
+
+  background: white;
+}
+
+.staff-input:focus-within {
+  border-color: #225ba7;
+
+  box-shadow:
+    0 0 0 3px rgba(34, 91, 167, 0.08);
+}
+
+.staff-input span {
+  font-size: 17px;
+
+  color: #63718a;
+}
+
+.staff-input input {
+  flex: 1;
+
+  border: none;
+
+  outline: none;
+
+  background: transparent;
+
+  color: #263a5c;
+
+  font-size: 14px;
+}
+
+.staff-input input::placeholder {
+  color: #9aa4b3;
+}
+
+
+/* LOGIN */
+
+.staff-login-button {
+  width: 100%;
+  height: 58px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #163c78;
+
+  color: white;
+
+  font-size: 15px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  transition: 0.2s;
+}
+
+.staff-login-button:hover {
+  background: #20549b;
+
+  transform: translateY(-1px);
+}
+
+.staff-login-button span:last-child {
+  margin-left: auto;
+
+  margin-right: 16px;
+
+  font-size: 20px;
+}
+
+
+/* SECURITY */
+
+.staff-security {
+  margin-top: 20px;
+
+  padding: 12px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 8px;
+
+  border-radius: 9px;
+
+  background: #f1f7f4;
+}
+
+.staff-security span {
+  color: #2c8a68;
+
+  font-weight: 700;
+}
+
+.staff-security p {
+  margin: 0;
+
+  color: #69786f;
+
+  font-size: 12px;
+}
+
+
+/* BACK */
+
+.staff-back {
+  margin-top: 21px;
+
+  border: none;
+
+  background: none;
+
+  color: #68758a;
+
+  font-size: 13px;
+
+  cursor: pointer;
+}
+
+.staff-back:hover {
+  color: #17488f;
+}
+
+
+/* FOOTER */
+
+.staff-footer {
+  position: absolute;
+
+  bottom: 16px;
+
+  z-index: 2;
+
+  margin: 0;
+
+  color: #66758a;
+
+  font-size: 11px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .staff-auth-page {
+    padding: 95px 16px 55px;
+  }
+
+  .staff-brand {
+    top: 20px;
+    left: 20px;
+  }
+
+  .staff-brand h2 {
+    font-size: 19px;
+  }
+
+  .staff-brand p {
+    font-size: 7px;
+  }
+
+  .staff-card {
+    padding: 32px 22px 28px;
+
+    border-radius: 20px;
+  }
+
+  .staff-icon {
+    width: 55px;
+    height: 55px;
+
+    font-size: 25px;
+  }
+
+  .staff-card h1 {
+    font-size: 26px;
+  }
+
+  .staff-subtitle {
+    font-size: 12px;
+  }
+
+  .staff-login-button {
+    height: 54px;
+
+    font-size: 13px;
+  }
+}

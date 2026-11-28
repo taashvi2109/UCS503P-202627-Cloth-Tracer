@@ -1,0 +1,669 @@
+* {
+  box-sizing: border-box;
+}
+
+.tshirt-page {
+  min-height: 100vh;
+
+  background-image:
+    linear-gradient(
+      rgba(255, 255, 255, 0.64),
+      rgba(255, 255, 255, 0.75)
+    ),
+    url("../assets/image.png");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  color: #11145d;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.tshirt-header {
+  height: 145px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 30px 45px;
+
+  gap: 25px;
+}
+
+.tshirt-back-button {
+  border: none;
+  background: transparent;
+
+  color: #35149f;
+
+  font-size: 58px;
+
+  cursor: pointer;
+
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tshirt-header h1 {
+  margin: 0;
+
+  font-size: 42px;
+
+  font-weight: 750;
+
+  color: #10145e;
+}
+
+
+/* =========================
+   MAIN
+========================= */
+
+.tshirt-main {
+  width: 100%;
+
+  padding: 20px 25px 45px;
+}
+
+.tshirt-upload-card {
+  width: 100%;
+  max-width: 1500px;
+
+  margin: auto;
+
+  background: rgba(255, 255, 255, 0.88);
+
+  border: 1px solid rgba(110, 65, 200, 0.12);
+
+  border-radius: 28px;
+
+  padding: 42px;
+
+  box-shadow:
+    0 12px 45px rgba(45, 25, 100, 0.12);
+
+  backdrop-filter: blur(5px);
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.tshirt-upload-heading {
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+}
+
+.tshirt-upload-heading h2 {
+  margin: 0 0 10px;
+
+  font-size: 38px;
+
+  color: #10145e;
+}
+
+.tshirt-upload-heading p {
+  margin: 0;
+
+  font-size: 24px;
+
+  color: #68668d;
+}
+
+.tshirt-item-counter {
+  background: #f0e7ff;
+
+  color: #4d1cb3;
+
+  padding: 15px 23px;
+
+  border-radius: 13px;
+
+  font-size: 23px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+}
+
+
+/* =========================
+   CAMERA / GALLERY
+========================= */
+
+.tshirt-upload-options {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 35px;
+
+  margin-top: 40px;
+}
+
+.tshirt-upload-option {
+  min-height: 225px;
+
+  border: 2px solid #e1d9ef;
+
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.82);
+
+  cursor: pointer;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 20px;
+
+  color: #11145d;
+
+  transition: 0.2s ease;
+}
+
+.tshirt-upload-option:hover {
+  transform: translateY(-2px);
+
+  border-color: #6430c4;
+
+  box-shadow:
+    0 8px 25px rgba(80, 35, 170, 0.12);
+}
+
+.tshirt-upload-icon {
+  width: 100px;
+  height: 100px;
+
+  border-radius: 50%;
+
+  background: #f0e7ff;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 48px;
+}
+
+.tshirt-upload-option span {
+  font-size: 27px;
+
+  font-weight: 650;
+}
+
+
+/* =========================
+   DIVIDER
+========================= */
+
+.tshirt-section-line {
+  height: 1px;
+
+  background: #e4dfeb;
+
+  margin: 35px 0;
+}
+
+
+/* =========================
+   UPLOADED SECTION
+========================= */
+
+.tshirt-uploaded-section h3 {
+  margin: 0;
+
+  font-size: 30px;
+
+  color: #11145d;
+}
+
+.tshirt-uploaded-help {
+  margin: 10px 0 30px;
+
+  font-size: 21px;
+
+  color: #716e97;
+}
+
+
+/* =========================
+   IMAGES
+========================= */
+
+.tshirt-image-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 25px;
+}
+
+.tshirt-uploaded-image {
+  position: relative;
+
+  height: 390px;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  background: #f4f0fa;
+
+  border: 1px solid #e2dcef;
+}
+
+.tshirt-uploaded-image img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  display: block;
+}
+
+.tshirt-remove-image {
+  position: absolute;
+
+  top: 14px;
+  right: 14px;
+
+  width: 48px;
+  height: 48px;
+
+  border: none;
+
+  border-radius: 50%;
+
+  background: white;
+
+  color: #11145d;
+
+  font-size: 36px;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================
+   ADD MORE
+========================= */
+
+.tshirt-add-more {
+  height: 390px;
+
+  border-radius: 20px;
+
+  border: 2px dashed #c6afea;
+
+  background: rgba(255, 255, 255, 0.70);
+
+  color: #5120b6;
+
+  cursor: pointer;
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 13px;
+}
+
+.tshirt-add-more-icon {
+  font-size: 58px;
+}
+
+.tshirt-add-more strong {
+  font-size: 27px;
+}
+
+.tshirt-add-more span {
+  font-size: 20px;
+
+  color: #746c98;
+}
+
+
+/* =========================
+   NOTES
+========================= */
+
+.tshirt-notes-section h3 {
+  margin: 0 0 18px;
+
+  font-size: 29px;
+
+  color: #11145d;
+}
+
+.tshirt-notes-section h3 span {
+  font-weight: 400;
+
+  color: #77749a;
+}
+
+.tshirt-notes-box {
+  position: relative;
+}
+
+.tshirt-notes-box textarea {
+  width: 100%;
+
+  min-height: 145px;
+
+  resize: none;
+
+  border: 2px solid #ddd7e8;
+
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.86);
+
+  padding: 20px;
+
+  font-size: 20px;
+
+  font-family: inherit;
+
+  color: #11145d;
+
+  outline: none;
+}
+
+.tshirt-notes-box textarea:focus {
+  border-color: #642ac3;
+}
+
+.tshirt-notes-box textarea::placeholder {
+  color: #9693a9;
+}
+
+.tshirt-character-count {
+  position: absolute;
+
+  right: 18px;
+  bottom: 14px;
+
+  font-size: 17px;
+
+  color: #77748e;
+}
+
+
+/* =========================
+   DONE
+========================= */
+
+.tshirt-done-button {
+  width: 100%;
+
+  margin-top: 30px;
+
+  min-height: 110px;
+
+  border: none;
+
+  border-radius: 18px;
+
+  background: linear-gradient(
+    90deg,
+    #5020bd,
+    #6526cf
+  );
+
+  color: white;
+
+  cursor: pointer;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 18px;
+
+  box-shadow:
+    0 8px 20px rgba(81, 33, 192, 0.22);
+}
+
+.tshirt-done-check {
+  width: 45px;
+  height: 45px;
+
+  border: 3px solid white;
+
+  border-radius: 50%;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  font-size: 28px;
+
+  font-weight: bold;
+}
+
+.tshirt-done-button div {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+}
+
+.tshirt-done-button strong {
+  font-size: 31px;
+}
+
+.tshirt-done-button small {
+  margin-top: 5px;
+
+  font-size: 20px;
+}
+
+
+/* =========================
+   CAMERA
+========================= */
+
+.tshirt-camera-overlay {
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 9999;
+
+  background: rgba(10, 8, 25, 0.78);
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 25px;
+}
+
+.tshirt-camera-box {
+  width: min(850px, 95vw);
+
+  background: white;
+
+  border-radius: 25px;
+
+  overflow: hidden;
+}
+
+.tshirt-camera-header {
+  height: 75px;
+
+  padding: 0 25px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+
+  color: #11145d;
+}
+
+.tshirt-camera-header h2 {
+  margin: 0;
+}
+
+.tshirt-camera-header button {
+  border: none;
+
+  background: transparent;
+
+  font-size: 38px;
+
+  color: #11145d;
+
+  cursor: pointer;
+}
+
+.tshirt-camera-video {
+  width: 100%;
+
+  max-height: 65vh;
+
+  background: #111;
+
+  display: block;
+
+  object-fit: cover;
+}
+
+.tshirt-camera-controls {
+  min-height: 100px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 35px;
+
+  padding: 20px;
+}
+
+.tshirt-camera-cancel {
+  border: none;
+
+  background: #eee9f7;
+
+  color: #3f1b94;
+
+  padding: 14px 28px;
+
+  border-radius: 12px;
+
+  font-size: 18px;
+
+  cursor: pointer;
+}
+
+.tshirt-capture-button {
+  width: 65px;
+  height: 65px;
+
+  border-radius: 50%;
+
+  border: 5px solid #eee;
+
+  background: #5a22c4;
+
+  color: white;
+
+  font-size: 28px;
+
+  cursor: pointer;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+
+  .tshirt-upload-card {
+    padding: 25px;
+  }
+
+  .tshirt-upload-heading {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .tshirt-upload-options {
+    grid-template-columns: 1fr;
+  }
+
+  .tshirt-image-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .tshirt-header {
+    padding: 20px;
+  }
+
+  .tshirt-header h1 {
+    font-size: 30px;
+  }
+
+  .tshirt-main {
+    padding: 10px;
+  }
+
+  .tshirt-upload-card {
+    padding: 20px;
+  }
+
+  .tshirt-image-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tshirt-uploaded-image,
+  .tshirt-add-more {
+    height: 330px;
+  }
+}

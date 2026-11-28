@@ -1,0 +1,523 @@
+* {
+  box-sizing: border-box;
+}
+
+.student-details-page {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 5%;
+
+  /* Laundry background */
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(235, 243, 251, 0.94) 0%,
+      rgba(240, 246, 252, 0.82) 38%,
+      rgba(245, 248, 252, 0.62) 65%,
+      rgba(240, 245, 250, 0.72) 100%
+    ),
+    url("https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?auto=format&fit=crop&w=2200&q=90");
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+
+  overflow: hidden;
+}
+
+
+/* =========================
+   LEFT BRAND SECTION
+========================= */
+
+.student-brand-section {
+  width: 43%;
+  max-width: 560px;
+
+  position: relative;
+  z-index: 2;
+
+  text-align: center;
+
+  padding: 20px;
+}
+
+.student-brand-logo {
+  width: 110px;
+  height: 110px;
+
+  margin: 0 auto 18px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 28px;
+
+  background: rgba(255, 255, 255, 0.55);
+
+  box-shadow:
+    0 10px 35px rgba(20, 55, 100, 0.12);
+
+  font-size: 48px;
+}
+
+
+/* CLOTH TRACER */
+
+.student-brand-section h1 {
+  margin: 0;
+
+  font-size: clamp(38px, 4vw, 60px);
+
+  line-height: 1;
+
+  font-weight: 800;
+
+  letter-spacing: -2px;
+
+  color: #17396f;
+}
+
+.student-brand-section h1 span {
+  color: #176ac5;
+}
+
+
+/* Tagline */
+
+.student-tagline {
+  margin: 18px 0 0;
+
+  font-size: 16px;
+
+  letter-spacing: 4px;
+
+  font-weight: 600;
+
+  color: #17396f;
+}
+
+
+/* Small line */
+
+.student-brand-line {
+  width: 65px;
+  height: 3px;
+
+  margin: 22px auto;
+
+  border-radius: 10px;
+
+  background: #173f78;
+}
+
+
+/* Because text */
+
+.student-brand-description {
+  max-width: 310px;
+
+  margin: 0 auto;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-style: italic;
+
+  font-size: 20px;
+
+  line-height: 1.45;
+
+  color: #17396f;
+}
+
+
+/* =========================
+   FORM CARD
+========================= */
+
+.student-details-card {
+  width: 650px;
+  max-width: 100%;
+
+  position: relative;
+  z-index: 3;
+
+  padding: 42px 48px 35px;
+
+  background: rgba(255, 255, 255, 0.96);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  border-radius: 27px;
+
+  box-shadow:
+    0 25px 80px rgba(18, 51, 91, 0.20);
+
+  backdrop-filter: blur(10px);
+}
+
+
+/* Heading */
+
+.student-details-card h2 {
+  margin: 0;
+
+  color: #142f61;
+
+  font-size: 36px;
+
+  font-weight: 750;
+}
+
+.student-details-subtitle {
+  margin: 8px 0 28px;
+
+  color: #69778d;
+
+  font-size: 16px;
+}
+
+
+/* =========================
+   FORM
+========================= */
+
+.student-form {
+  width: 100%;
+}
+
+.form-label {
+  display: block;
+
+  margin-bottom: 7px;
+
+  color: #142f61;
+
+  font-size: 14px;
+
+  font-weight: 650;
+}
+
+.required {
+  color: #d32f2f;
+}
+
+
+/* Input rows */
+
+.form-row {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 22px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+
+/* Input */
+
+.input-wrapper {
+  height: 54px;
+
+  display: flex;
+  align-items: center;
+
+  gap: 11px;
+
+  padding: 0 15px;
+
+  border: 1px solid #d1d8e3;
+
+  border-radius: 11px;
+
+  background: #ffffff;
+
+  transition: 0.2s;
+}
+
+.input-wrapper:focus-within {
+  border-color: #2463ad;
+
+  box-shadow:
+    0 0 0 3px rgba(36, 99, 173, 0.08);
+}
+
+.input-icon {
+  width: 20px;
+
+  color: #64728a;
+
+  font-size: 16px;
+
+  text-align: center;
+}
+
+.input-wrapper input,
+.input-wrapper select {
+  width: 100%;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  color: #243a5c;
+
+  font-size: 14px;
+}
+
+.input-wrapper input::placeholder {
+  color: #9aa4b2;
+}
+
+.input-wrapper select {
+  cursor: pointer;
+
+  appearance: none;
+}
+
+
+/* Hostel */
+
+.hostel-wrapper {
+  position: relative;
+}
+
+.hostel-arrow {
+  position: absolute;
+
+  right: 16px;
+
+  color: #17396f;
+
+  pointer-events: none;
+}
+
+
+/* Save button */
+
+.save-button {
+  width: 100%;
+  height: 58px;
+
+  margin-top: 5px;
+
+  border: none;
+
+  border-radius: 11px;
+
+  background: #173d78;
+
+  color: white;
+
+  font-size: 16px;
+
+  font-weight: 650;
+
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  transition: 0.2s;
+
+  box-shadow:
+    0 8px 20px rgba(23, 61, 120, 0.18);
+}
+
+.save-button:hover {
+  background: #20569e;
+
+  transform: translateY(-1px);
+}
+
+.save-arrow {
+  font-size: 21px;
+}
+
+
+/* Login */
+
+.existing-account {
+  margin: 20px 0 0;
+
+  text-align: center;
+
+  color: #7b8799;
+
+  font-size: 14px;
+}
+
+.existing-account button {
+  border: none;
+
+  background: none;
+
+  color: #173f82;
+
+  font-size: 14px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.existing-account button:hover {
+  text-decoration: underline;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+
+  .student-details-page {
+    flex-direction: column;
+
+    padding: 90px 25px 40px;
+
+    background-attachment: scroll;
+  }
+
+  .student-brand-section {
+    width: 100%;
+
+    max-width: 650px;
+
+    padding-bottom: 30px;
+  }
+
+  .student-brand-logo {
+    width: 75px;
+    height: 75px;
+
+    font-size: 34px;
+
+    margin-bottom: 12px;
+  }
+
+  .student-brand-section h1 {
+    font-size: 40px;
+  }
+
+  .student-tagline {
+    font-size: 13px;
+  }
+
+  .student-brand-description {
+    font-size: 16px;
+  }
+
+  .student-details-card {
+    width: 650px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+  .student-details-page {
+    padding: 30px 15px 35px;
+
+    justify-content: flex-start;
+  }
+
+  .student-brand-section {
+    padding: 15px 5px 25px;
+  }
+
+  .student-brand-logo {
+    width: 65px;
+    height: 65px;
+
+    font-size: 29px;
+
+    border-radius: 18px;
+  }
+
+  .student-brand-section h1 {
+    font-size: 34px;
+
+    letter-spacing: -1.5px;
+  }
+
+  .student-tagline {
+    margin-top: 10px;
+
+    font-size: 10px;
+
+    letter-spacing: 2.5px;
+  }
+
+  .student-brand-line {
+    margin: 14px auto;
+
+    width: 45px;
+  }
+
+  .student-brand-description {
+    max-width: 250px;
+
+    font-size: 14px;
+  }
+
+  .student-details-card {
+    padding: 28px 20px 25px;
+
+    border-radius: 20px;
+  }
+
+  .student-details-card h2 {
+    font-size: 27px;
+  }
+
+  .student-details-subtitle {
+    font-size: 13px;
+
+    margin-bottom: 23px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+
+    gap: 0;
+  }
+
+  .form-group {
+    margin-bottom: 16px;
+  }
+
+  .input-wrapper {
+    height: 52px;
+  }
+
+  .save-button {
+    height: 55px;
+
+    font-size: 14px;
+  }
+
+  .existing-account {
+    font-size: 12px;
+  }
+}
