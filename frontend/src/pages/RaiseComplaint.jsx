@@ -72,7 +72,7 @@ function RaiseComplaint() {
 
             try {
                 const response = await fetch(
-                    `http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/users/${studentId}`
+                    `https://ucs503p-202627-cloth-tracer-production.up.railway.app/api/users/${studentId}`
                 );
 
                 const result = await response.json();
@@ -127,7 +127,7 @@ function RaiseComplaint() {
 
         try {
             const response = await fetch(
-                `http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/laundry/record/${receiptId}/${studentId}`
+                `https://ucs503p-202627-cloth-tracer-production.up.railway.app/api/laundry/record/${receiptId}/${studentId}`
             );
 
             const result = await response.json();
@@ -214,7 +214,7 @@ function RaiseComplaint() {
 
         try {
             const response = await fetch(
-                "http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/complaints",
+                "https://ucs503p-202627-cloth-tracer-production.up.railway.app/api/complaints",
                 {
                     method: "POST",
                     headers: {

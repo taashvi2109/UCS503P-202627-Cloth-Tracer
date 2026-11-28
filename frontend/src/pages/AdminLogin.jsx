@@ -25,7 +25,7 @@ function AdminLogin() {
       setLoading(true);
 
       const response = await fetch(
-        "http://https://ucs503p-202627-cloth-tracer-production.up.railway.app /api/admin/login",
+        "https://ucs503p-202627-cloth-tracer-production.up.railway.app/api/admin/login",
         {
           method: "POST",
           headers: {

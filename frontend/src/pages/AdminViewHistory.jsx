@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "../styles/AdminViewHistory.css";
-const API_URL = "http://https://ucs503p-202627-cloth-tracer-production.up.railway.app ";
+const API_URL = "https://ucs503p-202627-cloth-tracer-production.up.railway.app";
 
 function AdminViewHistory() {
   const navigate = useNavigate();
