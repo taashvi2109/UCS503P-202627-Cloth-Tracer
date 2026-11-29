@@ -1,392 +1,303 @@
-# ClothTracer
+# 🧺 ClothTracer
 ### Smart Digital Hostel Laundry Management System
 
-**ClothTracer** is a web-based hostel laundry management platform designed to simplify and digitize the traditional campus laundry process. It helps students track their laundry, maintain digital records, view previous laundry slips, and report misplaced clothes.
+**Making Campus Laundry Smarter, Simpler and More Reliable.**
 
-The platform combines a centralized laundry management system with AI-powered image matching to help laundry staff identify unidentified clothes and reconnect them with their rightful owners.
+ClothTracer is a web-based hostel laundry management platform designed to digitize and simplify the traditional campus laundry process. It provides students and laundry staff with a centralized system to manage laundry submissions, track status, maintain digital records and identify misplaced clothes using AI-powered image matching.
+
+The platform combines digital laundry slips, image-based records, cloud storage and an AI-assisted identification system to make laundry management more organized, transparent and efficient.
 
 ---
 
-## Project Information
+## 🌐 Project at a Glance
 
-| Detail | Description |
+| Attribute | Details |
 |---|---|
 | Project Name | ClothTracer |
-| Project Type | Web-Based Application |
-| Domain | Hostel Laundry Management |
-| Course | UCS503P – Software Engineering |
-| Institution | Thapar Institute of Engineering and Technology |
-| Academic Year | 2026–27 |
+| Category | Web-Based Management System |
+| Domain | Software Engineering |
 | Group | 3C5A |
+| Frontend | React.js + Vite |
+| Backend | Node.js + Express.js |
+| Database | MySQL |
+| Authentication | Firebase Authentication |
+| Image Storage | Cloudinary |
+| AI Technology | CLIP (Contrastive Language–Image Pre-training) |
+| AI Service | Python + FastAPI |
+| Deployment | Railway |
 | Repository | [GitHub Repository](https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer) |
 
-## Problem Statement
+**Live Application:** [Open ClothTracer](https://splendid-enchantment-production-816de9ba.up.railway.app)
 
-Traditional hostel laundry management often relies on handwritten slips, manual sorting, and informal communication between students and laundry staff.
+---
+
+## 🎯 Problem Statement
+
+Traditional hostel laundry management often relies on manual slips, physical records and informal communication between students and laundry staff.
 
 This creates several problems:
 
-- Students have limited visibility into their laundry status.
-- Physical laundry slips can get misplaced or damaged.
-- Clothes may get mixed up during bulk washing and sorting.
-- Identifying unidentified or misplaced clothes is difficult.
-- Students lack a centralized record of their previous laundry submissions.
-- Complaints and collection-related information are difficult to manage systematically.
+- Difficulty tracking submitted clothes and their current status.
+- Risk of clothes getting misplaced or mixed up.
+- Lack of proper digital records for submitted laundry.
+- Difficulty identifying unidentified or unclaimed clothes.
+- Time-consuming complaint handling and verification.
+- Limited transparency in the laundry management process.
 
-These challenges highlight the need for a centralized digital platform that improves transparency, accountability, and overall laundry management.
-
-## Proposed Solution
-
-ClothTracer provides a unified digital platform for students and laundry staff.
-
-The system enables students to create and manage digital laundry records, upload clothing images, track laundry progress, and access their previous laundry history.
-
-Laundry staff can manage laundry operations, upload unidentified clothing images, and use an AI-based matching mechanism to identify potential owners.
-
-The platform aims to reduce manual effort, improve record management, and make the campus laundry experience more organized and reliable.
+ClothTracer addresses these challenges by introducing a centralized digital platform with image-based identification and organized laundry tracking.
 
 ---
 
-## Key Features
+## 💡 Proposed Solution
 
-### 1. Student Module
+ClothTracer provides a unified platform that connects students and laundry staff through a digital laundry management workflow.
 
-- Student registration and login.
-- Secure Google authentication.
-- Submit laundry details digitally.
-- Upload clothing images for identification.
-- Generate and maintain digital laundry slips.
-- View current laundry records and status.
-- Access previous laundry submission history.
-- Report misplaced or incorrectly returned clothes.
-- Receive relevant laundry-related updates.
-- Confirm successful collection through the Received Properly option.
+The system offers:
 
-### 2. Laundry Staff Module
+- Digital laundry submission and slip generation.
+- Image uploads for maintaining visual records of clothes.
+- Laundry history and status tracking.
+- Dedicated staff-side laundry management.
+- AI-powered identification of unidentified clothes.
+- Top-5 candidate matching for misplaced garments.
+- Claim confirmation by potential owners.
+- Digital complaint records and collection management.
 
-- Access the laundry management interface.
-- View and manage student laundry records.
-- Monitor submitted laundry details.
-- Upload images of unidentified or misplaced clothes.
-- Initiate AI-based cloth matching.
-- View the top five potential student matches.
-- Review candidate information and matching results.
-- Manage the identification and collection process.
+The objective is to reduce manual effort, improve accountability and make the overall laundry experience more reliable.
 
-### 3. AI-Based Cloth Identification
+---
 
-ClothTracer integrates an AI-powered image matching system using **OpenAI CLIP (Contrastive Language–Image Pre-training)**.
+## ✨ Key Features
 
-The matching system helps laundry staff identify unidentified clothes by comparing the uploaded clothing image with the clothing images already stored in the system.
+### 👨‍🎓 Student Portal
 
-**Matching workflow:**
+- Secure Google sign-in through Firebase Authentication.
+- Submit laundry through a digital submission process.
+- Upload photographs of individual clothes.
+- Receive digital laundry slips.
+- View previous laundry submissions and their status.
+- Track laundry history.
+- Report misplaced or missing clothes.
+- Receive relevant notifications regarding laundry updates.
+- Confirm successful collection through the **Received Properly** option.
 
-1. Laundry staff uploads an image of an unidentified cloth.
-2. The image is processed by the Python FastAPI AI service.
-3. CLIP generates image representations for comparison.
-4. The system compares the unidentified image against stored student clothing images.
+### 🧺 Laundry Staff Portal
+
+- Manage incoming laundry submissions.
+- View student laundry records and uploaded images.
+- Access digital laundry slips.
+- Manage laundry processing and status updates.
+- Upload unidentified clothes for AI-assisted identification.
+- Review AI-generated matching candidates.
+- Manage collection and complaint-related records.
+
+### 🤖 AI-Powered Cloth Identification
+
+One of ClothTracer's major features is its AI-assisted identification system.
+
+When a piece of clothing becomes unidentified or misplaced:
+
+1. Laundry staff uploads an image of the unidentified cloth.
+2. The AI service processes the image.
+3. CLIP generates image embeddings.
+4. The uploaded image is compared against available reference clothing images.
 5. Similarity scores are calculated.
-6. The top five potential matches are displayed to the laundry staff.
-7. Relevant students can be notified and asked to confirm whether the displayed clothing belongs to them.
+6. The system returns the top 5 matching candidates.
+7. Potential owners can confirm whether the clothing belongs to them.
 
-**Important:** AI-based matching is designed as a staff-side identification assistance feature. The system presents potential matches rather than automatically declaring ownership.
-
-### 4. Digital Laundry History
-
-- Maintain a digital record of laundry submissions.
-- Access previously generated laundry slips.
-- View historical laundry information.
-- Keep database records available even after successful collection.
-
-When a student selects **Received Properly**, the associated laundry images are removed from Cloudinary while the corresponding SQL records are retained for historical reference.
-
-### 5. Image Management
-
-- Cloudinary-based image storage.
-- Secure image upload and retrieval.
-- Organized storage of laundry images.
-- Image cleanup after successful collection.
+The AI matching functionality is designed for administrative use, helping staff identify misplaced clothes more efficiently.
 
 ---
 
-## Laundry Management Workflow
+## 🔄 How ClothTracer Works
 
-ClothTracer digitizes the traditional hostel laundry process.
+The platform follows a structured workflow from laundry submission to final collection.
 
-### Overall Workflow
+### Laundry Management Workflow
 
 ```mermaid
 flowchart TD
-    A[Student Login] --> B[Submit Laundry Details]
+    A([Student Login]) --> B[Submit Laundry]
     B --> C[Upload Clothing Images]
     C --> D[Generate Digital Laundry Slip]
-    D --> E[Laundry Staff Receives Laundry]
-    E --> F[Sorting and Washing]
-    F --> G[Drying and Processing]
-    G --> H[Laundry Ready for Collection]
-    H --> I[Student Collects Laundry]
+    D --> E[Staff Receives Laundry]
+    E --> F[Laundry Processing]
+    F --> G[Update Laundry Status]
+    G --> H[Student Views History and Status]
+    H --> I[Collect Laundry]
     I --> J[Received Properly]
-    J --> K[Image Cleanup]
-    K --> L[Historical Record Retained]
+    J --> K[Delete Associated Cloudinary Images]
+    K --> L[Retain SQL Laundry History]
+    L --> M([Process Completed])
 ```
 
-### AI-Based Identification Workflow
+### AI Identification Workflow
 
 ```mermaid
 flowchart TD
-    A[Staff Uploads Unidentified Cloth Image]
-    A --> B[Python FastAPI Service]
-    B --> C[CLIP Image Processing]
-    C --> D[Compare with Stored Clothing Images]
-    D --> E[Calculate Similarity Scores]
-    E --> F[Display Top 5 Matches]
-    F --> G[Notify Potential Students]
-    G --> H{Ownership Confirmation}
-    H -->|Claim| I[Identification Confirmed]
-    H -->|Not Mine| J[Reject Candidate]
+    A([Unidentified Cloth]) --> B[Staff Uploads Image]
+    B --> C[AI Matching Service]
+    C --> D[CLIP Image Embedding]
+    D --> E[Compare with Reference Images]
+    E --> F[Calculate Similarity Scores]
+    F --> G[Rank Matching Results]
+    G --> H[Return Top 5 Candidates]
+    H --> I{Owner Verification}
+    I -->|Claim| J[Confirm Ownership]
+    I -->|Not Mine| K[Reject Candidate]
+    K --> L[Review Other Candidates]
+    J --> M([Identification Completed])
 ```
 
 ---
 
-## System Architecture
+## 🧠 AI Architecture and Image Matching
 
-ClothTracer follows a modular client-server architecture consisting of a frontend, backend, relational database, cloud image storage, authentication service, and an independent AI matching service.
+ClothTracer integrates a Python-based AI matching service using the CLIP model.
+
+**Model:** `openai/clip-vit-base-patch32`
+
+CLIP is a multimodal model capable of representing images and text in a shared embedding space. ClothTracer uses its image representation capabilities to compare clothing photographs.
+
+### AI Matching Pipeline
+
+| Stage | Description |
+|---|---|
+| Image Input | Unidentified clothing photograph |
+| Preprocessing | Prepare image for model processing |
+| Embedding Generation | Generate image features using CLIP |
+| Reference Comparison | Compare against stored clothing references |
+| Similarity Calculation | Measure image similarity |
+| Ranking | Rank candidates based on similarity |
+| Output | Return top 5 potential matches |
+
+### AI Service Components
+
+The AI implementation is maintained in `frontend/ai-matching/`.
+
+| File / Folder | Responsibility |
+|---|---|
+| `ai_matching.py` | AI matching service |
+| `generate_embeddings.py` | Generate clothing image embeddings |
+| `match_clothes.py` | Clothing image matching |
+| `requirements.txt` | Python dependencies |
+| `reference_clothes/` | Reference clothing images |
+| `unknown_clothes/` | Unidentified clothing images |
+
+---
+
+## 🏗️ System Architecture
+
+ClothTracer follows a client-server architecture with separate application components for frontend, backend, database, cloud storage and AI-assisted image matching.
+
+### High-Level Architecture
 
 ```mermaid
 flowchart TB
     U[Student / Laundry Staff]
-    U --> FE[React Frontend]
 
-    FE --> AUTH[Firebase Authentication]
-    FE --> API[Node.js + Express Backend]
+    subgraph FRONTEND["Frontend Layer"]
+        R[React.js + Vite]
+        F[Firebase Authentication]
+    end
 
-    API --> DB[(MySQL Database)]
-    API --> CLOUD[Cloudinary Image Storage]
-    API --> AI[Python FastAPI Service]
+    subgraph BACKEND["Backend Layer"]
+        N[Node.js + Express.js]
+    end
 
-    AI --> CLIP[CLIP Image Embedding Model]
-    CLIP --> MATCH[Similarity Matching]
-    MATCH --> API
+    subgraph SERVICES["Supporting Services"]
+        DB[(MySQL Database)]
+        C[Cloudinary Image Storage]
+        AI[Python AI Matching Service]
+        CLIP[CLIP Model]
+    end
+
+    U --> R
+    R <--> F
+    R <-->|REST API| N
+    N <--> DB
+    N <--> C
+    N -->|AI Matching Request| AI
+    AI --> CLIP
+    CLIP --> AI
+    AI -->|Top 5 Matches| N
+    N --> R
 ```
 
-### Architecture Components
+### Component Responsibilities
 
-| Component | Responsibility |
-|---|---|
-| Frontend | Student and staff user interfaces |
-| Backend | Application logic and REST API handling |
-| MySQL | User, laundry, and historical records |
-| Firebase | Google authentication |
-| Cloudinary | Clothing image storage |
-| FastAPI | AI matching service |
-| CLIP | Image representation and similarity comparison |
+- **Frontend:** Provides student and staff interfaces.
+- **Firebase:** Handles Google authentication.
+- **Backend:** Manages application requests and business logic.
+- **MySQL:** Stores structured laundry and application records.
+- **Cloudinary:** Stores uploaded clothing photographs.
+- **AI Service:** Processes unidentified clothing images and performs similarity matching.
+- **CLIP:** Generates image representations used for matching.
 
 ---
 
-## Technology Stack
+## 🛠️ Technology Stack
 
 | Layer | Technology |
 |---|---|
 | Frontend | React.js |
-| Backend | Node.js |
+| Build Tool | Vite |
+| Frontend Language | JavaScript |
+| Backend Runtime | Node.js |
 | Backend Framework | Express.js |
 | Database | MySQL |
-| Authentication | Firebase Google Authentication |
-| Image Storage | Cloudinary |
-| AI Framework | Python FastAPI |
-| AI Model | OpenAI CLIP (`openai/clip-vit-base-patch32`) |
-| Image Processing | Python |
-| Version Control | Git and GitHub |
+| Authentication | Firebase Authentication |
+| Cloud Image Storage | Cloudinary |
+| AI Programming Language | Python |
+| AI Framework | FastAPI |
+| AI Model | OpenAI CLIP |
+| Model Library | Hugging Face Transformers |
 | Deployment | Railway |
-
-### Why These Technologies?
-
-- **React.js:** Provides a component-based and interactive user interface.
-- **Node.js and Express.js:** Handle application logic, API requests, and database operations.
-- **MySQL:** Maintains structured and persistent laundry records.
-- **Firebase:** Simplifies Google-based authentication.
-- **Cloudinary:** Provides cloud-based image storage and management.
-- **FastAPI:** Allows the AI matching functionality to operate as a separate service.
-- **CLIP:** Enables visual similarity comparison between clothing images.
+| Version Control | Git & GitHub |
 
 ---
 
-## Database Management
+## 📂 Project Structure
 
-ClothTracer uses MySQL as its primary relational database.
+The repository contains two main areas: application source code and academic project documentation.
 
-The database maintains the application's structured information, including:
+### Application Source Code — `main` Branch
 
-- Student information
-- Laundry submission records
-- Clothing image references
-- Laundry history
-- Relevant identification and collection information
-
-### Database Responsibilities
-
-1. Store and retrieve student information.
-2. Maintain digital laundry slip records.
-3. Track laundry submissions and associated details.
-4. Maintain historical laundry records.
-5. Support communication between the application backend and AI service.
-
-Cloudinary is used separately for image storage, while MySQL maintains the corresponding application records.
-
----
-
-## Authentication and Security
-
-ClothTracer incorporates authentication and data management mechanisms to provide controlled access to the platform.
-
-- Google authentication through Firebase.
-- Backend API validation.
-- Role-based access to student and staff functionality.
-- Environment-based configuration for sensitive credentials.
-- Centralized database management.
-- Cloud-based image storage.
-
-Sensitive credentials and API keys should be maintained in environment variables and must not be committed to the public repository.
-
----
-
-## Getting Started
-
-Follow these steps to set up ClothTracer locally.
-
-### Prerequisites
-
-Make sure the following software is installed:
-
-| Requirement | Purpose |
-|---|---|
-| Node.js and npm | Frontend and backend execution |
-| Python 3.10+ | AI matching service |
-| MySQL Server | Database |
-| Git | Repository cloning |
-| Firebase Account | Google authentication configuration |
-| Cloudinary Account | Image storage configuration |
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer.git
-
-cd UCS503P-202627-Cloth-Tracer
+```text
+UCS503P-202627-Cloth-Tracer/
+│
+├── frontend/
+│   │
+│   ├── ai-matching/
+│   │   ├── reference_clothes/
+│   │   ├── unknown_clothes/
+│   │   ├── ai_matching.py
+│   │   ├── generate_embeddings.py
+│   │   ├── match_clothes.py
+│   │   └── requirements.txt
+│   │
+│   ├── public/
+│   ├── src/
+│   ├── .gitignore
+│   ├── README.md
+│   ├── eslint.config.js
+│   ├── index.html
+│   ├── package.json
+│   ├── package-lock.json
+│   └── vite.config.js
+│
+├── laundry-backend/
+│   ├── package.json
+│   ├── package-lock.json
+│   └── server.js
+│
+├── .gitignore
+└── start-all.bat
 ```
 
-### 2. Backend Setup
+### Academic Documentation — `master` Branch
 
-Navigate to the backend source directory.
-
-Install the required Node.js dependencies:
-
-```bash
-npm install
-```
-
-Configure the backend environment variables, including:
-
-- MySQL database configuration
-- Firebase authentication configuration
-- Cloudinary credentials
-- Backend port and other required settings
-
-Start the backend using the project's configured start script.
-
-### 3. Database Setup
-
-1. Install and start MySQL Server.
-2. Create the required ClothTracer database.
-3. Configure the database connection details.
-4. Apply the project's database schema.
-5. Verify that the backend can communicate with MySQL.
-
-### 4. Frontend Setup
-
-Navigate to the frontend directory.
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Configure the Firebase client settings and backend API URL.
-
-Start the development server using:
-
-```bash
-npm run dev
-```
-
-### 5. AI Service Setup
-
-Navigate to the Python AI service directory.
-
-Create and activate a virtual environment:
-
-```bash
-python -m venv venv
-```
-
-Activate it on Windows:
-
-```bash
-venv\Scripts\activate
-```
-
-Install the Python dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-Configure the AI service and CLIP model before starting the FastAPI application using its configured Uvicorn entry point.
-
-**Note:** The exact directory names, environment variable names, database initialization commands, and startup scripts should match the current source code.
-
----
-
-## Deployment
-
-ClothTracer is deployed using Railway.
-
-The deployment architecture separates the application components so that the frontend and backend can communicate through configured service URLs.
-
-| Component | Hosting / Service |
-|---|---|
-| Frontend | Railway |
-| Backend | Railway |
-| Database | MySQL |
-| Image Storage | Cloudinary |
-| AI Matching | Python FastAPI |
-
-The deployed application uses environment-based configuration for database connections, authentication, image storage, and service communication.
-
----
-
-## Testing and Verification
-
-The application can be evaluated through the following functional testing scenarios:
-
-| Test Scenario | Expected Result |
-|---|---|
-| Student Registration | Student account is created successfully |
-| Google Login | Authentication is completed |
-| Laundry Submission | Digital laundry record is generated |
-| Image Upload | Clothing images are stored |
-| Laundry History | Previous records are displayed |
-| AI Matching | Top five potential matches are displayed |
-| Ownership Response | Candidate can claim or reject a match |
-| Collection Confirmation | Image cleanup is initiated |
-| Historical Records | SQL records remain available |
-
----
-
-## Project Structure
-
-The repository follows the UCS503P project template structure.
+The documentation branch maintains the course-related project resources and deliverables.
 
 ```text
 UCS503P-202627-Cloth-Tracer/
@@ -395,89 +306,246 @@ UCS503P-202627-Cloth-Tracer/
 │   └── workflows/
 │
 ├── assets/
-│   └── Project screenshots and assets
-│
 ├── code/
-│   └── Application source code
-│       ├── frontend/
-│       ├── backend/
-│       └── AI service/
-│
 ├── docs/
-│   └── Project documentation
-│
 ├── journals/
-│   └── Team member journals
-│
 ├── project-proposal/
-│   └── Project proposal
-│
-├── project-report-prototype-stage/
-│
 ├── project-report-final/
-│   └── Final project report
+├── project-report-prototype-stage/
 │
 ├── LICENSE
 ├── Makefile
 ├── mkdocs.yml
+├── pyproject.toml
 └── README.md
 ```
 
-*The application subdirectory names above are illustrative; retain the actual directory names present in the repository.*
+**Note:** The application source code is maintained in the `main` branch, whereas the academic documentation and course deliverables are maintained in the `master` branch. The two structures should not be interpreted as one combined directory.
 
 ---
 
-## Future Scope
+## 🚀 Installation and Setup Guide
 
-The following enhancements can be explored in future versions:
+Follow these steps to run the application locally.
 
-- Real-time laundry status notifications.
-- Improved AI matching accuracy.
-- Advanced image similarity and ranking mechanisms.
-- Automated laundry status updates.
-- Detailed administrative analytics and reports.
-- Enhanced complaint tracking and resolution.
-- Mobile-friendly application experience.
-- More advanced laundry tracking and operational management.
+### Prerequisites
+
+Install the following before starting:
+
+- Node.js and npm
+- Python 3.10 or later
+- MySQL Server
+- Git
+- Firebase project credentials
+- Cloudinary account credentials
+
+### 1. Clone the Repository
+
+```bash
+git clone -b main https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer.git
+
+cd UCS503P-202627-Cloth-Tracer
+```
+
+### 2. Install Frontend Dependencies
+
+```bash
+cd frontend
+
+npm install
+```
+
+Configure the Firebase and backend connection settings using the environment variable names referenced in the frontend source code.
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+### 3. Configure the Backend
+
+Open another terminal:
+
+```bash
+cd UCS503P-202627-Cloth-Tracer/laundry-backend
+
+npm install
+```
+
+Configure the MySQL database connection and Cloudinary credentials using the configuration expected by `server.js`.
+
+Start the backend:
+
+```bash
+node server.js
+```
+
+### 4. Set Up the AI Matching Service
+
+Open another terminal:
+
+```bash
+cd UCS503P-202627-Cloth-Tracer/frontend/ai-matching
+```
+
+Install the Python dependencies:
+
+```bash
+python -m venv venv
+```
+
+Activate the virtual environment.
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Configure the AI service connection and model dependencies according to the Python service configuration.
+
+Start the AI service using the application's configured entry point.
+
+### 5. Run the Application
+
+The repository also contains a Windows startup script:
+
+```text
+start-all.bat
+```
+
+It is provided as a convenient project-level startup option. Ensure the required dependencies and environment configuration are available before using it.
+
+**Important:** Keep database credentials, Firebase configuration secrets and Cloudinary API credentials private. Do not commit secret environment files to GitHub.
 
 ---
 
-## Team
+## ☁️ Deployment
 
-**Group 3C5A**
+ClothTracer is deployed using Railway.
 
-| Team Member | Roll Number |
+The deployment setup connects the frontend, backend and AI matching functionality through their configured service URLs.
+
+### Deployment Components
+
+| Component | Platform |
 |---|---|
-|Minkal Goyal|1024030675|
-|Taashvi Aggarwal|1024030681|
-|Anshika Bansal|1024030689|
+| Frontend | Railway |
+| Backend | Railway |
+| AI Matching Integration | Railway API connection |
+| Image Storage | Cloudinary |
+| Database | MySQL |
+
+The frontend communicates with the backend through configured API endpoints. The backend connects to the database and image storage services, while AI matching requests are routed to the configured AI service.
+
+**Live Application:** [ClothTracer – Open Application](https://splendid-enchantment-production-816de9ba.up.railway.app)
+
+**Source Code:** [GitHub Repository](https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer)
+
+---
+
+## 🧪 Testing and Verification
+
+The application can be verified through the following functional areas:
+
+| Module | Verification |
+|---|---|
+| Authentication | Student and staff login |
+| Laundry Submission | Submit laundry and upload photographs |
+| Digital Records | Generate and view laundry slips |
+| Laundry History | Retrieve previous submissions |
+| Status Tracking | Verify laundry status updates |
+| AI Matching | Upload unidentified clothing images |
+| Candidate Matching | Retrieve top 5 matching candidates |
+| Ownership Verification | Claim / Not Mine response |
+| Image Management | Verify Cloudinary image cleanup after collection |
+| Database | Verify persistence of laundry history |
+
+---
+
+## 🔐 Data Management and Security
+
+ClothTracer uses separate services to manage authentication, structured records and uploaded images.
+
+- Firebase Authentication supports secure sign-in.
+- MySQL maintains structured application records.
+- Cloudinary manages clothing image storage.
+- Backend APIs handle application operations.
+- AI-assisted identification is restricted to the administrative workflow.
+- Laundry history is retained even after associated clothing images are deleted following successful collection.
+- Sensitive credentials should be stored securely and never exposed in public source code.
+
+---
+
+## 🔮 Future Scope
+
+The following enhancements can further improve ClothTracer:
+
+- Real-time notifications for laundry status changes.
+- Improved AI matching accuracy through larger reference datasets.
+- Advanced image similarity and ranking techniques.
+- Detailed laundry analytics and reporting.
+- Automated complaint resolution workflows.
+- Improved mobile responsiveness.
+- Enhanced staff-side management and reporting.
+- Additional deployment and performance optimizations.
+
+---
+
+## 📚 Project Documentation
+
+The repository also contains academic documentation and project deliverables.
+
+| Resource | Link |
+|---|---|
+| Source Code | [GitHub – Main Branch](https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer/tree/main) |
+| Project Proposal | [Project Proposal](https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer/tree/master/project-proposal) |
+| Prototype Report | [Prototype Stage Report](https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer/tree/master/project-report-prototype-stage) |
+| Final Project Report | [Final Report](https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer/tree/master/project-report-final) |
+| Documentation | [Documentation Folder](https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer/tree/master/docs) |
+
+---
+
+## 👥 Team
+
+**Group: 3C5A**
+
+| Roll Number | Name |
+|---|---|
+| 1024030675 | Minkal Goyal |
+| 1024030681 | Taashvi Aggarwal |
+| 1024030689 | Anshika Bansal |
 
 **Institution:** Thapar Institute of Engineering and Technology
 
-**Course:** UCS503P – Software Engineering (2026–27)
+**Course:** UCS503P – Software Engineering
+---
+
+## 📄 License
+
+This project is developed as part of the Software Engineering course project at Thapar Institute of Engineering and Technology.
+
+Refer to the repository's `LICENSE` file for licensing details.
 
 ---
 
-## Project Documentation
+<p align="center">
 
-| Resource | Description |
-|---|---|
-| [Source Code](https://github.com/taashvi2109/UCS503P-202627-Cloth-Tracer) | Complete project repository |
-| Project Proposal | Initial project objectives and planning |
-| Final Project Report | Detailed implementation and project outcomes |
-| Installation Guide | Local environment setup and execution |
-| API Documentation | Backend and AI service API details |
+**ClothTracer — Bringing Intelligence and Transparency to Campus Laundry Management.**
 
----
+*Designed to make every piece of clothing easier to track, manage and identify.*
 
-## Conclusion
-
-ClothTracer aims to transform the traditional hostel laundry process into a more organized, transparent, and technology-driven system.
-
-By combining digital laundry records, centralized management, cloud-based image storage, and AI-powered clothing identification, the platform addresses common challenges associated with misplaced clothes and manual laundry tracking.
-
-The project demonstrates the practical application of full-stack web development, database management, cloud integration, and artificial intelligence in solving a real-world campus problem.
-
----
-
-**ClothTracer — Making Hostel Laundry Smarter, Simpler, and More Accountable.**
+</p>
